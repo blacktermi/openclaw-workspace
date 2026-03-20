@@ -143,7 +143,8 @@ PORT, DATABASE_URL, JWT_SECRET, FAL_KEY, OPENROUTER_API_KEY, WHATSAPP (Twilio), 
 **Endpoint unique** : `https://tribal.enterprises/mcp` (aussi accessible via `tribalprint.ci/mcp`)
 **Transport** : Streamable HTTP (stateless), auth Bearer JWT
 **mcporter** : installe globalement (`~/.mcporter/mcporter.json`)
-**Total** : 291 outils sur 4 backends
+**Total** : 298 outils sur 4 serveurs mcporter (tribal-core, tribal-agency, tribal-flow, tribal-full)
+**Mise a jour** : 20/03/2026 — systeme MCP optimise pour reduire la consommation de tokens
 
 ### Tribal Ops (182 outils — localhost:3000)
 Commandes, livraisons, stocks, tresorerie, comptabilite, marketing, messaging, AI Studio, LLM, bot, campagnes, promo codes, boutique, Facebook Ads (creation campagnes + publication FB/IG), analyst, production, backup, securite
@@ -159,8 +160,9 @@ Leads, prospects, projets clients, devis, factures, paiements, workflow, contact
 ### KAUI (45 outils — prefix `kaui_` — localhost:4000)
 Commandes livraison, coursiers, livraisons, comptabilite, zones/tarifs, Shopify sync, support client, admin multi-tenant
 
-### Tribal Flow (22 outils — prefix `flow_` — localhost:3847)
+### Tribal Flow + YouTube (47 outils — prefix `flow_` / `youtube_` — localhost:3847)
 Projets video, idees, taches kanban, calendrier, profil/XP/gamification, quetes, stats, parametres, timer pomodoro, miniatures IA, scripts IA, recherche
+**YouTube (7 nouveaux)** : youtube_dashboard, youtube_videos, youtube_sync, youtube_analytics, youtube_seo_score, youtube_optimize, youtube_import_md
 
 ## Delegation
 
