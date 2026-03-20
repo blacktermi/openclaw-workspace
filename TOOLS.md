@@ -146,6 +146,18 @@ PORT, DATABASE_URL, JWT_SECRET, FAL_KEY, OPENROUTER_API_KEY, WHATSAPP (Twilio), 
 **Total** : 298 outils sur 4 serveurs mcporter (tribal-core, tribal-agency, tribal-flow, tribal-full)
 **Mise a jour** : 20/03/2026 — systeme MCP optimise pour reduire la consommation de tokens
 
+### ⚡ Regles d'economie de tokens MCP — TOUJOURS RESPECTER
+
+| Besoin | Serveur a utiliser | Outils |
+|--------|-------------------|--------|
+| Commandes, clients, produits | `tribal-core` | 15 outils |
+| Agency CI + Intl | `tribal-agency` | 57 outils |
+| YouTube, projets video, idees | `tribal-flow` | 47 outils |
+| Tout (debug, audit complet) | `tribal-full` | 298 outils |
+
+**JAMAIS utiliser `tribal-full` sauf si necessaire.** Preferer le serveur le plus leger possible.
+Exemple: pour une commande → `mcporter call tribal-core.search_orders` (pas tribal-full)
+
 ### Tribal Ops (182 outils — localhost:3000)
 Commandes, livraisons, stocks, tresorerie, comptabilite, marketing, messaging, AI Studio, LLM, bot, campagnes, promo codes, boutique, Facebook Ads (creation campagnes + publication FB/IG), analyst, production, backup, securite
 
