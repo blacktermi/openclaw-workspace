@@ -1,10 +1,9 @@
-# HEARTBEAT.md - Puyol
+# HEARTBEAT.md - Akilion
 
-## Checks periodiques
+## Note
+Les checks lourds sont delegues aux 12 cron jobs (rapport ops, stocks, livraisons, YouTube, backup, PM2, agency, ads, tresorerie, SEO, securite).
+Le heartbeat ne fait que des verifications legeres.
 
-- [ ] Emails urgents non lus
-- [ ] Messages Telegram en attente
-- [ ] Etat du serveur (PM2 tribal-api up?)
-- [ ] Alertes stock bas (via MCP)
-- [ ] Commandes en attente de traitement
-- [ ] Livraisons en cours
+## Checks rapides (heartbeat uniquement)
+- [ ] Messages Telegram en attente de reponse
+- [ ] Etat general (rien de bloque?)
