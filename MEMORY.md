@@ -10,6 +10,25 @@
 - **Fix devise Tribal Agency Intl** : Bug corrige — les pages ops n'etaient pas souscrites au store Zustand `useCurrency()`. 7 fichiers corriges.
 - **Renommage** : Tribal Agency → Tribal Studio Ltd (nom indisponible au UK)
 
+## 2026-03-20 — Objectifs & Vision Joseph
+
+- **Objectif 2026** : Maximiser les revenus et s'expatrier à Dubaï
+- **Tribal Studio Ltd** : Société créée au UK (renommée depuis Tribal Agency car nom indisponible)
+- **Tribal Agency International** : `tribal-agency-intl-api` déployé sur le serveur (PM2, port dédié, DB PostgreSQL séparée `tribal_agency_intl`)
+- **Domaines live** : tribalprint.ci, tribalagency.africa, tribal.enterprises, kaui.app
+- **Projet off-shore/UK** : Structurer une entité pour que Tribal Agency devienne internationale
+- **Automatisation calendrier mensuel** : Cron à créer — le 1er de chaque mois, générer toutes les tâches récurrentes dans Tribal Flow pour le mois entier
+
+### Planning hebdo type (base pour le cron mensuel)
+- **Lun/Jeu** : Dev matin (8h-12h) + Commandes→Imprimeur (14h-17h) + Salle (19h30)
+- **Mar** : Dev toute la journée
+- **Mer** : Souka Emballage matin + Dev après-midi + Salle (19h30)
+- **Ven** : Souka Emballage matin + Dev/réflexion après-midi
+- **Sam** : YouTube (tournage/montage) + Leg Day (19h30)
+- **Dim** : YouTube (publish) + Leg Day (19h30)
+- **Tous les jours** : WhatsApp
+- **Dernier jour du mois** : Bilan mensuel
+
 ## 2026-03-06 — Setup complet
 
 - 8 agents OpenClaw configures: Akilion (main), Ops, Dev, Marketing, Design, Electron, WhatsApp, Agency
