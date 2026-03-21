@@ -151,6 +151,7 @@ PORT, DATABASE_URL, JWT_SECRET, FAL_KEY, OPENROUTER_API_KEY, WHATSAPP (Twilio), 
 | Besoin | Serveur a utiliser | Outils |
 |--------|-------------------|--------|
 | Commandes, clients, produits | `tribal-core` | 15 outils |
+| Rapports ops, livraisons, stocks, tresorerie | `tribal-ops` | 112 outils |
 | Agency CI + Intl | `tribal-agency` | 57 outils |
 | YouTube, projets video, idees | `tribal-flow` | 47 outils |
 | Tout (debug, audit complet) | `tribal-full` | 298 outils |
