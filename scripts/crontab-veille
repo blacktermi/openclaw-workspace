@@ -1,0 +1,5 @@
+# Veille IA automatique - toutes les heures
+0 * * * * /Users/macbookpro/.openclaw/workspace/scripts/cron-veille-ia.sh
+
+# Test immédiat (se retire automatiquement après 1 exécution)
+* * * * * /Users/macbookpro/.openclaw/workspace/scripts/veille-ia-advanced.py && crontab -l | grep -v "Test immédiat" | crontab -

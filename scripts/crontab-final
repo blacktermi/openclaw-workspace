@@ -1,0 +1,2 @@
+# Veille IA automatique - toutes les heures
+0 * * * * /Users/macbookpro/.openclaw/workspace/scripts/cron-veille-ia.sh

@@ -1,0 +1,6 @@
+Sun Mar 22 00:00:02 GMT 2026: Démarrage cron veille IA
+Traceback (most recent call last):
+  File "/Users/macbookpro/.openclaw/workspace/scripts/veille-ia-simple.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Sun Mar 22 00:00:04 GMT 2026: Fin cron veille IA
